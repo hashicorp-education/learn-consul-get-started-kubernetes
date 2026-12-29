@@ -2,7 +2,7 @@ kind: Cluster
 apiVersion: kind.x-k8s.io/v1alpha4
 nodes:
 - role: control-plane
-  image: kindest/node:v1.24.0
+  image: kindest/node:v1.37.0
   extraPortMappings:
   - containerPort: 443
     hostPort: 443
@@ -15,4 +15,7 @@ nodes:
     protocol: TCP
   - containerPort: 8443
     hostPort: 8443
+    protocol: TCP
+  - containerPort: 8080
+    hostPort: 8080
     protocol: TCP
