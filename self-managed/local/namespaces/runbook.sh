@@ -40,6 +40,8 @@ kubectl -n kube-system rollout restart deployment coredns
 kubectl apply -f namespaces/product-api-db-ns1.yaml
 kubectl apply -f namespaces/product-api-ns2.yaml
 
+
+# Result: Services can't communicate across namespaces
 kubectl logs -n ns2 services/product-api -c product-api
 
 # If created in the same NS, the services communicate:
